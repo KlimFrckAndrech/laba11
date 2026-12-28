@@ -1,1 +1,7 @@
-.element { min-width: 0; overflow: hidden; border-radius: 10px; background: #fff; color: #000; }
+.element {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fff;
+  color: #000;
+}
