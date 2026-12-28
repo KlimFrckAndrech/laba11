@@ -1,0 +1,2 @@
+.header { max-width: 880px; height: 74px; margin: 45px auto 0; border-bottom: 2px solid rgba(84,84,84,.7); }
+@media screen and (max-width: 630px) { .header { height: 56px; margin-top: 28px; padding: 0 8px; } }

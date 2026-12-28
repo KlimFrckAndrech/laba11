@@ -1,0 +1,2 @@
+.profile__info { min-width: 0; }
+@media screen and (max-width: 630px) { .profile__info { width: 100%; text-align: center; } }
