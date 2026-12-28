@@ -1,0 +1,1 @@
+.popup { position: fixed; inset: 0; z-index: 1; display: none; align-items: center; justify-content: center; padding: 0 19px; overflow-y: auto; background: rgba(0,0,0,.5); }
