@@ -1,2 +1,14 @@
-.element__like { flex-shrink: 0; width: 22px; height: 19px; padding: 0; border: 0; background: transparent url(../../../images/like.png) center / contain no-repeat; font-size: 26px; cursor: pointer; }
-.element__like:hover { opacity: .5; }
+.element__like {
+  flex-shrink: 0;
+  width: 22px;
+  height: 19px;
+  padding: 0;
+  border: 0;
+  background: transparent url(../../../images/like.png) center / contain
+    no-repeat;
+  font-size: 26px;
+  cursor: pointer;
+}
+.element__like:hover {
+  opacity: 0.5;
+}

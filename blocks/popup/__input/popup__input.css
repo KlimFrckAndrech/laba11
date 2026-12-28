@@ -1,1 +1,13 @@
-.popup__input { width: 100%; padding: 0 0 9px; border: 0; border-bottom: 2px solid rgba(0,0,0,.2); font: 400 14px/17px "Inter", Arial, sans-serif; }
+.popup__input {
+  width: 100%;
+  padding: 0 0 9px;
+  border: 0;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+  font:
+    400 14px/17px "Inter",
+    Arial,
+    sans-serif;
+}
+.popup__input:hover {
+  border-bottom-color: rgba(0, 0, 0, 0.5);
+}
