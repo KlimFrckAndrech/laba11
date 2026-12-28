@@ -1,0 +1,2 @@
+.element__like { flex-shrink: 0; width: 24px; height: 22px; padding: 0; border: 0; background: transparent url(../../../images/like.svg) center / contain no-repeat; font-size: 26px; cursor: pointer; }
+.element__like:hover { opacity: .5; }
